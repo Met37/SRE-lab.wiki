@@ -588,7 +588,7 @@ preference, they will be allotted to distinct departments.
 **Appendix B:** Analysis Models
 
 
-
+![](https://github.com/Met37/SRE-lab/blob/main/srs_image/srs_images.png)
 
 
 
