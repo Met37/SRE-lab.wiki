@@ -26,3 +26,6 @@
 
 * Every member of the team is added to the GitHub repository are added as collaborators.
 * Features for Sprint-1 need to be discussed
+
+
+*Prepared by Jannatul Ferdous Mirza*
