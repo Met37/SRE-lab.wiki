@@ -27,8 +27,8 @@
 |_.Action     |_.Allocated team member(s)    |_.Deadline     |
 |i.             |A |25/09/2022 |
 |ii.             |M     |25/09/2022   |
-|iii.             |M      |25/09/2022|
-|iv.             |JFM               |25/09/2022|
+|iii.             |JFM      |25/09/2022|
+|iv.             |AR               |25/09/2022|
 
 
 
