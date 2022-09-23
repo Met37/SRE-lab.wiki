@@ -16,11 +16,11 @@
 ***
 
 * Discuss 4 features for sprint 1
-* Everyone should be able to use –
-  * Create login page
-  * Create student database (with dataset and input functionality)
-  * Create admin database (with dataset and input functionality)
-  * Student subject choice form
+  ##  Create login page
+  ##  Create student database (with dataset and input functionality)
+  ##  Create admin database (with dataset and input functionality)
+  ##  Student subject choice form 
+* Everyone should be able to use – Xampp, PHP, HTML, CSS
 * Discuss appropriate roles and responsibilities 
 
 
