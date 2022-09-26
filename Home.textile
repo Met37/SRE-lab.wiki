@@ -20,6 +20,16 @@ The after admission portal is an online based portal that targets to handle the 
 Admins with pre-existing accounts can log-in. They are able to input marks of the examination, generate lists depicting which students are eligible for viva, lists to depict which students are allocated in which department and publish these lists.
 
 *Students*
-S
+Students will only be log-in after the viva phase of the admission process has been completed. A password for that respective student will be mailed or sent via phone message to that student for them to log-in using their ID. After logging in, the student will see their respective information and will be required to fill-up a form representing the department they want to get admitted to in order of their preference. Subject choice form will be unchangeable after submission
+
+*Subject Allocation*
+Subject will be allocated on basis of merit and that student's respective subject preference depending on availability of seats in that department. 
+
+*Migration*
+After allocation of a subject, the student will have the choice to enable auto-migration; a feature that will check if they can be allocated to a department of their higher preference depending on the vacancy in that department.
+
+*Database*
+MYSQL will be used to store the data of the admins and students.
+
 
 
